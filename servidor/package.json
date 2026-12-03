@@ -1,0 +1,13 @@
+{
+  "name": "boia-alerta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Painel e aviso no celular para a Boia Conectada",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.0"
+  }
+}
